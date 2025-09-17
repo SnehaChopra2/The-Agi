@@ -1,0 +1,10 @@
+[32mFound: [0m[32mlocalhost.testfire.net
+[0m
+[32mFound: [0m[32mwww.testfire.net
+[0m
+[32mFound: [0m[32mftp.testfire.net
+[0m
+[32mFound: [0m[32mdemo.testfire.net
+[0m
+[32mFound: [0m[32mdemo2.testfire.net
+[0m
